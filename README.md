@@ -9,7 +9,7 @@
 
 ## Как открыть
 
-Перейди по ссылке: https://github.com/nettbliss/restaurant-site
+Перейди по ссылке: nettbliss.github.io/restaurant-site/
 
 ## Структура
 

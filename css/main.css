@@ -388,3 +388,22 @@ footer ul > li > a:hover {
     flex-basis: 50%;
   }
 }
+.noDisplay {
+  display: none;
+}
+
+.menu-tab.active,
+.menu-tab.active-tab {
+  color: #ff6b35;
+  border-bottom: 2px solid #ff6b35;
+  font-weight: bold;
+}
+
+.menu-tab {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.menu-tab:hover {
+  color: #ff6b35;
+}
