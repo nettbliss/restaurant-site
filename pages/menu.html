@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TМеню ресторана Терруар в Воронеже. Завтраки, основные блюда, напитки, десерты. Цены в рублях." />
+    <title>Меню | Терруар Воронеж</title>
+
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/menu.css" />
+
+    <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon" />
+
+    <script src="https://kit.fontawesome.com/0acc85d45b.js" crossorigin="anonymous"></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="flex">
+        <div class="flex">
+          <a href="tel:+74732123456">
+            <i class="fa-solid fa-phone"></i>&nbsp;
+            <p>+7 (473) 212-34-56</p>
+          </a>
+
+          <a href="mailto:info@terroir-vrn.ru">
+            <i class="fa-regular fa-envelope"></i>&nbsp;
+            <p>info@terroir-vrn.ru</p>
+          </a>
+        </div>
+      </div>
+
+      <nav class="flex">
+        <a href="../" class="logo flex">
+          <img src="../img/japanese-food.svg" alt="Терруар" />
+          <h2>Терруар</h2>
+        </a>
+        <i class="fa-solid fa-bars" id="mobMenu"></i>
+        <ul class="navigationMenu flex">
+          <i class="fa-solid fa-xmark mobileView" id="mobExit"></i>
+          <li><a href="../">Главная</a></li>
+          <li><a href="./about.html">О нас</a></li>
+          <li><a href="./menu.html">Меню</a></li>
+          <li><a href="./cont.html">Контакты</a></li>
+
+          <a href="./contact.html" class="basicBtn">Забронировать</a>
+        </ul>
+      </nav>
+    </header>
+
+    <section>
+      <h1>Наше меню</h1>
+      <p>
+        Мы учитываем все тенденции, чтобы предложить вам лучшие блюда для настоящего
+        гастрономического удовольствия.
+      </p>
+
+      <div class="menu-tabs flex">
+        <p class="menu-tab active-tab">Все</p>
+        <p class="menu-tab">Завтраки</p>
+        <p class="menu-tab">Основные блюда</p>
+        <p class="menu-tab">Напитки</p>
+        <p class="menu-tab">Десерты</p>
+      </div>
+
+      <section class="flex">
+        <div class="menu-item" data-type="breakfast">
+          <img
+            src="https://images.unsplash.com/photo-1613769049987-b31b641f25b1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YXZvY2FkbyUyMHRvYXN0fGVufDB8fDB8fHww"
+            alt="Avocado Toast"
+            loading="lazy" />
+          <p class="price">890 ₽</p>
+          <h3>Тост с авокадо</h3>
+          <p class="lightText">
+            Поджаренный хлеб, авокадо, яйцо пашот, салат, оливковое масло и специи.
+          </p>
+        </div>
+        <div class="menu-item" data-type="breakfast">
+          <img
+            src="https://images.unsplash.com/photo-1582169505937-b9992bd01ed9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8ZWdnc3xlbnwwfHwwfHx8MA%3D%3D"
+            alt="Fried Eggs"
+            loading="lazy" />
+          <p class="price">550 ₽</p>
+          <h3>Яичница глазунья</h3>
+          <p class="lightText">Два яйца, салат и поджаренный тост.</p>
+        </div>
+        <div class="menu-item" data-type="main dishes">
+          <img
+            src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHBhc3RhfGVufDB8fDB8fHww"
+            alt="Pasta with Shrimp"
+            loading="lazy" />
+          <p class="price">1290 ₽</p>
+          <h3>Паста с креветками</h3>
+          <p class="lightText">Спагетти, тигровые креветки, сливочный соус, пармезан, чеснок.</p>
+        </div>
+        <div class="menu-item" data-type="drinks">
+          <img
+            src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y29ja3RhaWx8ZW58MHx8MHx8fDA%3D"
+            alt="Mojitos"
+            loading="lazy" />
+          <p class="price">350 ₽</p>
+          <h3>Безалкогольный мохито</h3>
+          <p class="lightText">Лайм, мята, тростниковый сахар, содовая.</p>
+        </div>
+        <div class="menu-item" data-type="desserts">
+          <img
+            src="https://images.unsplash.com/photo-1663329872246-55cda1f8df62?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHRpcmFtaXN1fGVufDB8MHwwfHx8MA%3D%3D"
+            alt="Tiramisu"
+            loading="lazy" />
+          <p class="price">590 ₽</p>
+          <h3>Тирамису</h3>
+          <p class="lightText">Сыр маскарпоне, кофе, какао, савоярди.</p>
+        </div>
+        <div class="menu-item" data-type="main dishes">
+          <img
+            src="https://images.unsplash.com/photo-1622973536968-3ead9e780960?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c3BhZ2hldHRpJTIwYm9sb2duZXNlfGVufDB8fDB8fHww"
+            alt="Spaghetti Bolognese"
+            loading="lazy" />
+          <p class="price">890 ₽</p>
+          <h3>Спагетти Болоньезе</h3>
+          <p>Говяжий фарш, томатный соус, пармезан, базилик.</p>
+        </div>
+        <div class="menu-item" data-type="breakfast">
+          <img
+            src="https://images.unsplash.com/photo-1623334044303-241021148842?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y3JvaXNzYW50fGVufDB8MHwwfHx8MA%3D%3D"
+            alt="Croissant"
+            loading="lazy" />
+          <p class="price">390 ₽</p>
+          <h3>Круассан с миндалем</h3>
+          <p>Слоеное тесто, миндальная начинка, сахарная пудра.</p>
+        </div>
+        <div class="menu-item" data-type="desserts">
+          <img
+            src="https://images.unsplash.com/photo-1619985632461-f33748ef8f3e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y2hlZXNlY2FrZXxlbnwwfDB8MHx8fDA%3D"
+            alt="Cheesecake"
+            loading="lazy" />
+          <p class="price">490 ₽</p>
+          <h3>Чизкейк Нью-Йорк</h3>
+          <p>Сливочный сыр, песочная основа, ягодный соус.</p>
+        </div>
+        <div class="menu-item" data-type="drinks">
+          <img
+            src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNvY2t0YWlsfGVufDB8fDB8fHww"
+            alt="Whiskey"
+            loading="lazy" />
+          <p class="price">550 ₽</p>
+          <h3>Гоголь-моголь</h3>
+          <p>Подается со льдом.</p>
+        </div>
+        <div class="menu-item" data-type="main dishes">
+          <img
+            src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cGl6emF8ZW58MHwwfDB8fHww"
+            alt="Pizza"
+            loading="lazy" />
+          <p class="price">890 ₽</p>
+          <h3>Пицца</h3>
+          <p>Томатный соус, моцарелла, говядина, курица, блю чиз.</p>
+        </div>
+        <div class="menu-item" data-type="desserts">
+          <img
+            src="https://images.unsplash.com/photo-1560801619-01d71da0f70c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aWNlJTIwY3JlYW18ZW58MHwwfDB8fHww"
+            alt="Ice Cream"
+            loading="lazy" />
+          <p class="price">390 ₽</p>
+          <h3>Мороженое</h3>
+          <p>Ваниль, клубника, шоколад, фисташка. Три шарика на выбор.</p>
+        </div>
+        <div class="menu-item" data-type="drinks">
+          <img
+            src="https://images.unsplash.com/photo-1550555179-ba6377f4b5ea?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjR8fGNvY2t0YWlsfGVufDB8MHwwfHx8MA%3D%3D"
+            alt="Martini"
+            loading="lazy" />
+          <p class="price">390 ₽</p>
+          <h3>Авторский лимонад.</h3>
+          <p>Подается со льдом.</p>
+        </div>
+      </section>
+    </section>
+
+<!-- Футер -->
+    <footer class="flex">
+      <div>
+        <div class="logo flex">
+          <img src="../img/japanese-food.png" alt="Терруар Воронеж" />
+          <h2 class="heading">Терруар</h2>
+        </div>
+        <p class="slogan">Гастрономическое пространство, где оживают вкусы Черноземья</p>
+      </div>
+
+      <ul>
+        <li class="heading">Навигация</li>
+        <li><a href="../">Главная</a></li>
+        <li><a href="./about.html">О нас</a></li>
+        <li><a href="./menu.html">Меню</a></li>
+        <li><a href="./cont.html">Контакты</a></li>
+        <li><a href="./contact.html">Забронировать стол</a></li>
+      </ul>
+
+      <div class="legal-info">
+        <p class="heading">Юридическая информация</p>
+        <p>ООО «Терруар»</p>
+        <p>ИНН 3664123456 | ОГРН 1203600001234</p>
+        <p>Юр. адрес: г. Воронеж, пр. Революции, д. 12</p>
+        <p><a href="#">Политика конфиденциальности</a></p>
+        <p><a href="#">Лицензия на осуществление деятельности</a></p>
+      </div>
+
+			<div>
+        <p class="heading">Мы в VK</p>
+        <div class="grid">
+          <a href="https://vk.com" target="_blank"><img src="../img/pexels-ash-376464 1.png" alt="Блины" class="img_footer" ></a>
+        <div>
+      <!-- <div>
+        <p class="heading">Мы в VK</p>
+        <div class="grid">
+          <a href="https://vk.com" target="_blank"
+            ><img src="../img/pexels-steve-3789885 1.png" alt="Лапша"
+          /></a>
+          <a href="https://vk.com" target="_blank"
+            ><img src="../img/eiliv-aceron-d5PbKQJ0Lu8-unsplash 1.png" alt="Картошка фри"
+          /></a>
+          <a href="https://vk.com" target="_blank"
+            ><img src="../img/pexels-ella-olsson-1640772 1.png" alt="Овощи"
+          /></a>
+          <a href="https://vk.com" target="_blank"
+            ><img src="../img/pexels-ash-376464 1.png" alt="Блины"
+          /></a>
+        </div> -->
+      </div>
+    </footer>
+    <p class="copyright">© 2026 ООО «Терруар».</p>
+    <!-- Конец футера -->
+    <script src="../js/main.js"></script>
+  </body>
+</html>

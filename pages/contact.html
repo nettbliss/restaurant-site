@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Забронировать стол в ресторане Терруар в Воронеже. Удобная форма бронирования, контакты, часы работы и адрес." />
+    <title>Бронирование | Терруар Воронеж</title>
+
+    <!-- styling -->
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/contact.css" />
+
+    <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon" />
+
+    <script src="https://kit.fontawesome.com/0acc85d45b.js" crossorigin="anonymous"></script>
+  </head>
+
+  <body class="gray-bkg">
+    <!-- Начало навигации -->
+    <header>
+      <div class="flex">
+        <div class="flex">
+          <a href="tel:+74732123456">
+            <i class="fa-solid fa-phone"></i>&nbsp;
+            <p>+7 (473) 212-34-56</p>
+          </a>
+
+          <a href="mailto:info@terroir-vrn.ru">
+            <i class="fa-regular fa-envelope"></i>&nbsp;
+            <p>info@terroir-vrn.ru</p>
+          </a>
+        </div>
+      </div>
+
+      <nav class="flex">
+        <a href="../" class="logo flex">
+          <img src="../img/japanese-food.svg" alt="Терруар Воронеж" />
+          <h2>Терруар</h2>
+        </a>
+        <i class="fa-solid fa-bars" id="mobMenu"></i>
+        <ul class="navigationMenu flex">
+          <i class="fa-solid fa-xmark mobileView" id="mobExit"></i>
+          <li><a href="../">Главная</a></li>
+          <li><a href="./about.html">О нас</a></li>
+          <li><a href="./menu.html">Меню</a></li>
+          <li><a href="./cont.html">Контакты</a></li>
+          <a href="./contact.html" class="basicBtn">Забронировать</a>
+        </ul>
+      </nav>
+    </header>
+    <!-- Конец навигации -->
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+      <h1>Забронировать стол</h1>
+      <p>
+        Заполните форму ниже, и мы подтвердим бронь в ближайшее время. Для больших компаний (от 8
+        человек) звоните по телефону.
+      </p>
+      <!-- Форма бронирования (такая же секция, просто форма внутри меньше) -->
+      <section class="booking-section">
+        <div class="booking-form-container">
+          <form action="" class="booking-form">
+            <h2>Детали бронирования</h2>
+
+            <div class="form-row">
+              <div class="inputContainer">
+                <label for="date">Дата</label>
+                <input type="date" name="date" id="date" value="2026-03-20" min="2026-03-15" />
+              </div>
+
+              <div class="inputContainer">
+                <label for="time">Время</label>
+                <select name="time" id="time">
+                  <option value="12:00">12:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="14:00">14:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="19:00" selected>19:00</option>
+                  <option value="20:00">20:00</option>
+                  <option value="21:00">21:00</option>
+                  <option value="22:00">22:00</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="inputContainer">
+                <label for="name">Имя</label>
+                <input type="text" id="name" placeholder="Иван Петров" />
+              </div>
+
+              <div class="inputContainer">
+                <label for="phone-number">Телефон</label>
+                <input type="tel" id="phone-number" placeholder="+7 (900) 123-45-67" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="inputContainer">
+                <label for="num">Количество гостей</label>
+                <input
+                  type="number"
+                  id="num"
+                  name="num"
+                  min="1"
+                  max="20"
+                  value="2"
+                  placeholder="2" />
+              </div>
+            </div>
+
+            <div class="inputContainer full-width">
+              <label for="comment">Особые пожелания</label>
+              <textarea
+                id="comment"
+                placeholder="Особый случай, предпочтения по месту, аллергии и т.д."
+                rows="2"></textarea>
+            </div>
+
+            <input type="submit" value="Забронировать" class="ctaBtn submit-btn" />
+          </form>
+        </div>
+      </section>
+    </section>
+
+    <!-- Контактная информация -->
+    <section class="contact-section">
+      <div class="info-card">
+        <h3>Контакты</h3>
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <p>пр. Революции, д. 12, Воронеж</p>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <p>+7 (473) 212-34-56</p>
+        </div>
+        <div class="info-item">
+          <i class="fa-regular fa-envelope"></i>
+          <p>info@terroir-vrn.ru</p>
+        </div>
+        <div class="info-item">
+          <i class="fa-regular fa-clock"></i>
+          <p>Ежедневно: 12:00 - 23:00</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Карта -->
+    <section class="map-section">
+      <iframe
+        src="https://yandex.ru/map-widget/v1/?um=constructor%3Ae1b8c8a2b8b8c8a2b8b8c8a2b8b8c8a2&amp;source=constructor"
+        width="100%"
+        height="350"
+        frameborder="0"
+        style="border: 0; border-radius: 12px"
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <!-- Футер -->
+    <footer class="flex">
+      <div>
+        <div class="logo flex">
+          <img src="../img/japanese-food.png" alt="Терруар Воронеж" />
+          <h2 class="heading">Терруар</h2>
+        </div>
+        <p class="slogan">Гастрономическое пространство, где оживают вкусы Черноземья</p>
+      </div>
+
+      <ul>
+        <li class="heading">Навигация</li>
+        <li><a href="../">Главная</a></li>
+        <li><a href="./about.html">О нас</a></li>
+        <li><a href="./menu.html">Меню</a></li>
+        <li><a href="./cont.html">Контакты</a></li>
+        <li><a href="./contact.html">Забронировать стол</a></li>
+      </ul>
+
+      <div class="legal-info">
+        <p class="heading">Юридическая информация</p>
+        <p>ООО «Терруар»</p>
+        <p>ИНН 3664123456 | ОГРН 1203600001234</p>
+        <p>Юр. адрес: г. Воронеж, пр. Революции, д. 12</p>
+        <p><a href="#">Политика конфиденциальности</a></p>
+        <p><a href="#">Лицензия на осуществление деятельности</a></p>
+      </div>
+
+      <div>
+        <p class="heading">Мы в VK</p>
+        <div class="grid">
+          <a href="https://vk.com" target="_blank" 
+            ><img src="../img/pexels-steve-3789885 1.png" alt="Лапша" class="img_footer"
+          /></a>
+
+      </div>
+    </footer>
+    <p class="copyright">© 2026 ООО «Терруар».</p>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>
